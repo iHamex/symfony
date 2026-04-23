@@ -1,0 +1,207 @@
+site_name: Symfony 8
+site_url: https://ihamex.github.io/symfony/
+# Documentation directory
+docs_dir: docs
+
+# Repository
+repo_name: symfony-docs
+
+# Theme Settings
+theme:
+  language: en
+  name: material
+  logo: media/logo.png
+  # favicon: media/favicon.png
+  palette:
+    - scheme: default
+      primary: 'white'
+      accent: 'orange'
+  icon:
+    admonition:
+      symfony8: octicons/rocket-16
+      note: octicons/tag-16
+      abstract: octicons/checklist-16
+      info: octicons/info-16
+      tip: octicons/squirrel-16
+      success: octicons/check-16
+      question: octicons/question-16
+      warning: octicons/alert-16
+      failure: octicons/x-circle-16
+      danger: octicons/zap-16
+      bug: octicons/bug-16
+      example: octicons/beaker-16
+      quote: octicons/quote-16
+  features:
+    # navigation.instant and navigation.prefetch, 
+    # are not compatible with Search on language switch toggle
+    #- navigation.instant
+    #- navigation.instant.prefetch
+    - navigation.path
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.code.select
+    - search.suggest
+    - search.highlight
+    - search.share
+    - toc.follow
+    - content.code.mermaid
+
+
+# CSS Settings
+extra_css:
+  - media/custom.css
+
+
+# JS Settings
+extra_javascript:
+  - media/custom.js
+
+
+# Extra Settings
+extra:
+  generator: false
+
+
+# Extensions
+markdown_extensions:
+  - pymdownx.highlight:
+      linenums: true 
+      linenums_style: pymdownx-inline
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+  - sane_lists
+
+# Plugins
+plugins:
+  - search
+
+# Navigation Structure
+nav:
+  - Home: index.md
+  
+  # Getting Started
+  - Getting Started:
+    - Setup & Installation: getting-started/setup-installation.md
+    - Creating Pages: getting-started/creating-pages.md
+    - Routing & URLs: getting-started/routing-urls.md
+    - Controllers: getting-started/controllers.md
+    - Templates & Twig: getting-started/templates-twig.md
+    - Configuration & Environment Variables: getting-started/configuration-env-vars.md
+  
+  # Architecture
+  - Architecture:
+    - Requests & Responses: architecture/requests-responses.md
+    - Kernel: architecture/kernel.md
+    - Services & Dependency Injection: architecture/services-di.md
+    - Events: architecture/events.md
+    - Attributes Reference: architecture/attributes-reference.md
+    - Contracts: architecture/contracts.md
+    - Bundles: architecture/bundles.md
+  
+  # The Basics
+  - The Basics:
+    - Databases & Doctrine: basics/databases-doctrine.md
+    - MySQL CRUD: basics/mysql-crud.md
+    - Oracle CRUD: basics/oracle-crud.md
+    - NoSQL CRUD (MongoDB): basics/nosql-crud.md
+    - Redis CRUD: basics/redis-crud.md
+    - Forms: basics/forms.md
+    - Multi-Step Forms: basics/multi-step-forms.md
+    - Tests: basics/tests.md
+    - Sessions: basics/sessions.md
+    - Cache: basics/cache.md
+    - Logger: basics/logger.md
+    - Errors & Debugging: basics/errors-debugging.md
+  
+  # Advanced Topics
+  - Advanced Topics:
+    - Console: advanced/console.md
+    - Mailer & Emails: advanced/mailer-emails.md
+    - Validation: advanced/validation.md
+    - Messaging & Queues: advanced/messaging-queues.md
+    - Scheduler & Cron Tasks: advanced/scheduler-cron.md
+    - Notifications: advanced/notifications.md
+    - Serialization: advanced/serialization.md
+    - The API Era: advanced/api-era.md
+    - JsonStreamer: advanced/json-streamer.md
+    - TypeInfo: advanced/typeinfo.md
+    - Translation & i18n: advanced/translation-i18n.md
+  
+  # Security
+  - Security:
+    - Security Introduction: security/introduction.md
+    - Users: security/users.md
+    - Authentication & Firewalls: security/authentication-firewalls.md
+    - JWT Authentication: security/jwt-authentication.md
+    - Two-Factor Authentication: security/two-factor-authentication.md
+    - Authorization & Voters: security/authorization-voters.md
+    - Passwords: security/passwords.md
+    - CSRF Protection: security/csrf.md
+    - LDAP: security/ldap.md
+  
+  # Front-end
+  - Front-end:
+    - Front-end Introduction: frontend/introduction.md
+    - Live Components: frontend/live-components.md
+    - Turbo: frontend/turbo.md
+    - AssetMapper: frontend/assetmapper.md
+    - Symfony UX & Stimulus: frontend/symfony-ux-stimulus.md
+    - Webpack Encore: frontend/webpack-encore.md
+    - WebLink: frontend/weblink.md
+  
+  # Utilities
+  - Utilities:
+    - HTTP Client: utilities/http-client.md
+    - Files & Filesystem: utilities/files-filesystem.md
+    - Expression Language: utilities/expression-language.md
+    - Locks: utilities/locks.md
+    - Workflows: utilities/workflows.md
+    - Strings & Unicode: utilities/strings-unicode.md
+    - UID & UUID: utilities/uid-uuid.md
+    - PHP Polyfills: utilities/php-polyfills.md
+    - YAML Parser: utilities/yaml-parser.md
+    - Webhooks: utilities/webhooks.md
+  
+  # Production
+  - Production:
+    - Deployment: production/deployment.md
+    - Performance: production/performance.md
+    - Observability: production/observability.md
+    - Resilience: production/resilience.md
+    - HTTP Cache: production/http-cache.md
+    - Cloud & Upsun: production/cloud-upsun.md
+    - Symfony AI: production/symfony-ai.md
+
+# Copyright Text
+copyright: © 2026 Hamed Okhovvat
+
+
