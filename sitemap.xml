@@ -2,282 +2,282 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://ihamex.github.io/symfony/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/api-era/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/console/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/json-streamer/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/mailer-emails/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/messaging-queues/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/notifications/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/scheduler-cron/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/serialization/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/translation-i18n/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/typeinfo/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/advanced/validation/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/architecture/attributes-reference/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/architecture/bundles/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/architecture/contracts/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/architecture/events/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/architecture/kernel/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/architecture/requests-responses/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/architecture/services-di/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/cache/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/databases-doctrine/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/errors-debugging/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/forms/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/logger/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/multi-step-forms/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/mysql-crud/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/nosql-crud/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/oracle-crud/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/redis-crud/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/sessions/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/basics/tests/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/frontend/assetmapper/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/frontend/introduction/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/frontend/live-components/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/frontend/symfony-ux-stimulus/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/frontend/turbo/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/frontend/weblink/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/frontend/webpack-encore/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/getting-started/configuration-env-vars/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/getting-started/controllers/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/getting-started/creating-pages/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/getting-started/routing-urls/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/getting-started/setup-installation/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/getting-started/templates-twig/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/production/cloud-upsun/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/production/deployment/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/production/http-cache/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/production/observability/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/production/performance/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/production/resilience/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/production/symfony-ai/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/security/authentication-firewalls/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/security/authorization-voters/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/security/csrf/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/security/introduction/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/security/jwt-authentication/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/security/ldap/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/security/passwords/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/security/two-factor-authentication/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/security/users/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/expression-language/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/files-filesystem/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/http-client/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/locks/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/php-polyfills/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/strings-unicode/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/uid-uuid/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/webhooks/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/workflows/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
     <url>
          <loc>https://ihamex.github.io/symfony/utilities/yaml-parser/</loc>
-         <lastmod>2026-04-23</lastmod>
+         <lastmod>2026-09-04</lastmod>
     </url>
 </urlset>
